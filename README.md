@@ -26,8 +26,7 @@ I'm a software developer focused on building scalable Business Intelligence plat
 
 ## GitHub Activity
 
-![GitHub Streak](https://streak-stats.demolab.com?user=ashot0907&theme=github-dark&hide_border=true)
-
+![GitHub Streak](https://streak-stats.demolab.com/?user=ashot0907&theme=github-dark&hide_border=true&v=2)
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ashot0907&color=blue&style=flat-square)
