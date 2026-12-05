@@ -39,7 +39,7 @@ Software engineer specializing in full-stack development, software architecture 
 
 ## Currently Working On
 
-Currently working on the development and architecture of **O Project** 
+Currently working on the development and architecture of **O_Project** 
 
 [![O Project](https://img.shields.io/badge/O%20PROJECT-Official%20Website-2563EB?style=for-the-badge&logoColor=white)](https://oproject.ai/)
 
