@@ -24,7 +24,7 @@ Software engineer specializing in full-stack development, software architecture 
 | **Frontend Engineering** | Modern and interactive web applications |
 
 
-## Professional Certifications
+
 
 <table>
   <tr>
